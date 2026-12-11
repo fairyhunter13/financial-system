@@ -1,6 +1,6 @@
 ---
 type: Decision
-resource: scripts/db-init.js
+resource: ../../scripts/db-init.js
 title: The search index is rebuilt, never committed, and the server runs without it
 description: data/wiki.db was 2.3 MB, about half the repo, and every content edit rewrote the whole binary in the diff. `npm run db:init` regenerates it, and devserver.js already degraded when it was absent.
 tags: [sqlite, build-artefact, repo-size]

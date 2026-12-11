@@ -1,5 +1,7 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
+title: financial-system knowledge
+description: Decisions, constraints and runbooks that explain why financial-system is built the way it is.
 ---
 
 # Subdirectories

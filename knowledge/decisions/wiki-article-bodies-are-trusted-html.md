@@ -1,6 +1,6 @@
 ---
 type: Decision
-resource: wiki.html
+resource: ../../wiki.html
 title: Wiki article bodies are trusted HTML, and two sinks deliberately skip the escaper
 description: An entry's `full` field in `js/data/entries/` holds a whole formatted document, so `wiki.html` renders it raw. The FTS5 `snippet()` string is raw for the same reason, because SQLite writes the `<mark>` tags into it.
 tags: [wiki, innerhtml, escaping, authoring]
